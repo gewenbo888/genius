@@ -326,7 +326,7 @@ function Body() {
             {lang === "zh" ? "别再让 12% 平台抽成吞噬你的现金流" : "Stop Losing $400+/mo on 12% Platform Fees"}
           </h3>
           <p className="text-xs md:text-sm opacity-80 max-w-3xl mb-4 leading-relaxed">
-            {lang === "zh" ? "经过 29 天 180 轮实测 86 款在线工具，所以第 1 步是把收银台收归自有：86 个 MCP/x402 接口与 84 套自托管源码包（$59 对比 $1,796，立省 $1,737）加《现实主权》数字版（¥99 / $29），利润 100% 归你。" : "After 29 days testing 86 live x402 APIs, however, step 1 is owning checkout: 84 self-hosted kits ($59 vs $1,796, save $1,737) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
+            {lang === "zh" ? "经过 29 天 180 轮实测 109 款在线工具，所以第 1 步是把收银台收归自有：109 个 MCP/x402 接口与 107 套自托管源码包（$59 对比 $2,233，立省 $2,174）加《现实主权》数字版（¥99 / $29），利润 100% 归你。" : "After 29 days testing 109 live x402 APIs, however, step 1 is owning checkout: 107 self-hosted kits ($59 vs $2,233, save $2,174) + 180k-word Reality Sovereignty OS ($29), 0% platform cut."}
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-3">
             <a href="https://psyverse.fun/pay?sku=master&src=genius" target="_blank" rel="noopener noreferrer" className="block rounded-xl p-4 border border-current/25 hover:opacity-90 transition-opacity">
@@ -334,12 +334,12 @@ function Body() {
               <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
             </a>
             <a href="https://psyverse.fun/pay?sku=sovereign-ai&src=genius#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl p-4 border border-current/25 hover:opacity-90 transition-opacity">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "生产源码合辑 · $59 对比 $1,796" : "PRODUCTION BUNDLE · $59 VS $1,796"}</div>
-              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub（86 工具 · 84 源码包）→" : "Sovereign AI Hub (86 Tools · 84 Kits) →"}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">{lang === "zh" ? "生产源码合辑 · $59 对比 $2,233" : "PRODUCTION BUNDLE · $59 VS $2,233"}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? "Sovereign AI Hub（109 工具 · 107 源码包）→" : "Sovereign AI Hub (109 Tools · 107 Kits) →"}</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
-            <a href="https://sovereign-ai.psyverse.fun/?src=genius" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "Sovereign AI 86 工具总站 ↗" : "Sovereign AI 86 Tools Hub ↗"}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=genius&amp;tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-semibold">⚡ $9 Top-5 Starter Pack ↗</a> <a href="https://sovereign-ai.psyverse.fun/?src=genius" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "Sovereign AI 109 工具总站 ↗" : "Sovereign AI 109 Tools Hub ↗"}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=genius" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}</a>
             <a href="https://psyverse.fun/payment?src=genius" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}</a>
           </div>
